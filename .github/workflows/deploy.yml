@@ -1,5 +1,5 @@
 name: Deploy Greene Gaming to GitHub Pages
-# Publication refresh: associate Curtain Call Session 1 portraits (2026-11-18).
+# Publication refresh: rebuild Session 68 artwork carousel with BOM-safe metadata (2026-11-30).
 
 on:
   push:
