@@ -1,5 +1,5 @@
 name: Deploy Greene Gaming to GitHub Pages
-# Publication refresh: Plaguestone Session 2 — A Turnip in the Stew (2026-11-30).
+# Publication refresh: repair Golarion calendar and active Plaguestone timeline (2026-12-15).
 
 on:
   push:
