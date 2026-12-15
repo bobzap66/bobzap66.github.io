@@ -1,5 +1,5 @@
 name: Deploy Greene Gaming to GitHub Pages
-# Publication refresh: repair Golarion calendar and active Plaguestone timeline (2026-12-15).
+# Publication refresh: add Curtain Call chronology through Session 4 (2026-12-15).
 
 on:
   push:
