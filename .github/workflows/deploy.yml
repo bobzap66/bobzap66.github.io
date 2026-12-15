@@ -1,5 +1,5 @@
 name: Deploy Greene Gaming to GitHub Pages
-# Publication refresh: add Curtain Call chronology through Session 4 (2026-12-15).
+# Publication refresh: publish Fall of Plaguestone Session 3 (2026-12-15).
 
 on:
   push:
