@@ -1,5 +1,5 @@
 name: Deploy Greene Gaming to GitHub Pages
-# Publication refresh: publish Fall of Plaguestone Session 3 (2026-12-15).
+# Publication refresh: publish Curtain Call original cast recording track 6, Gauntlight Awakens (2026-12-16).
 
 on:
   push:
